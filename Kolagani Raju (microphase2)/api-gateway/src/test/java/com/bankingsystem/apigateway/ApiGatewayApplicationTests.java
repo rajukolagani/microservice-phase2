@@ -1,0 +1,14 @@
+
+package com.bankingsystem.apigateway;
+
+// keyword: api-gateway test
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ApiGatewayApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+}
